@@ -1,0 +1,42 @@
+// Main function of the C++ program.
+#include <iostream>
+using namespace std;
+
+// First base class
+class Father {
+public:
+    // Function of Father class
+    void showFather() {
+        cout << "This is Father class" << endl;
+    }
+};
+
+// Second base class
+class Mother {
+public:
+    // Function of Mother class
+    void showMother() {
+        cout << "This is Mother class" << endl;
+    }
+};
+
+// Derived class inheriting from both Father and Mother
+class Child : public Father, public Mother {
+public:
+    // Function of Child class
+    void showChild() {
+        cout << "This is Child class" << endl;
+    }
+};
+
+int main() {
+    // Create object of Child class
+    Child c;
+
+    // Call functions from base and derived classes
+    c.showFather();
+    c.showMother();
+    c.showChild();
+
+    return 0;
+}
